@@ -33,7 +33,7 @@ Q: Does this plugin work in 1.8?
 A: No, UmbraAC is built for modern Minecraft versions (1.21.11 and 26.2). But we working for other versions.
 
 Q: Why is the language in chat Turkish?
-A: The original developer is Turkish. We are working on an English localization for a future update (v1.1).
+A: The original developer is Turkish. We are working on an English localization for a future update (v1.1) Edit: v1.1 is published!.
 
 Q: Can I use this on Aternos?
 A: Aternos does not allow custom plugin .jar uploads. You will need a paid host (like exaroton) or a local server to use this plugin.
